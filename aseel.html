@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأصيل للعطور</title>
+<meta name="claude:search" content="صفحة هبوط تجريبية بالعربي لمحل عطور شرقية اسمه الأصيل. تعرض أقسام العود والعنبر والمسك والورد بتصميم غامق ولمسات ذهبية.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140d09;--card:#21160f;--line:#47321f;--gold:#d8ae62;--text:#f4eadb;--muted:#bda98e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:18px/1.8 Tajawal,Tahoma,sans-serif}
+main{max-width:980px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:Amiri,serif;color:var(--gold);line-height:1.5}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+nav b{font:700 28px Amiri,serif;color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;margin-inline-start:18px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px;padding:72px 0}
+.hero div{flex:1 1 340px}
+h1{font-size:clamp(40px,8vw,68px)}
+.hero p{color:var(--muted);max-width:460px}
+.btn{display:inline-block;margin-top:26px;background:var(--gold);color:#1d1208;font-weight:700;padding:11px 30px;border-radius:99px;text-decoration:none}
+.hero svg{width:220px;max-width:100%;margin:auto}
+section{padding:40px 0}
+h2{font-size:36px;text-align:center;margin-bottom:24px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center}
+.card h3{font-size:28px}
+.card p{color:var(--muted);font-size:16px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var(--line)}
+strong{display:block;margin-top:12px;color:var(--gold);font-size:22px}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:22px}
+button{font:inherit;background:none;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:4px 20px;cursor:pointer}
+button.on{background:var(--gold);color:#1d1208}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<nav><b>الأصيل</b><span><a href="#scents">روايحنا</a><a href="#shop">الأسعار</a><a href="#visit">زورنا</a></span></nav>
+<div class="hero">
+<div>
+<h1>ريحة الشرق الأصيلة</h1>
+<p>عود وعنبر ومسك وروايح شرقية كتير، تختار منها اللي يشبهك ويفضل معاك طول اليوم. الأسعار من 250 لـ 1000 جنيه.</p>
+<a class="btn" href="#scents">اكتشف روايحنا</a>
+</div>
+<div>
+<svg viewBox="0 0 200 270" role="img" aria-label="زجاجة عطر">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cd85"/><stop offset="1" stop-color="#7a4a17"/></linearGradient></defs>
+<rect x="76" y="8" width="48" height="52" rx="10" fill="#d8ae62"/>
+<rect x="86" y="60" width="28" height="28" fill="#8d6a35"/>
+<path d="M50 88h100l35 45v95q0 32-32 32H47q-32 0-32-32v-95z" fill="url(#g)"/>
+<rect x="55" y="145" width="90" height="70" rx="8" fill="#1d1208"/>
+<text x="100" y="191" text-anchor="middle" font-family="Amiri,serif" font-size="30" fill="#d8ae62">الأصيل</text>
+</svg>
+</div>
+</div>
+<section id="scents">
+<h2>روايحنا</h2>
+<div class="grid">
+<div class="card"><h3>العود</h3><p>دافي وفخم، للمناسبات والسهرات.</p></div>
+<div class="card"><h3>العنبر</h3><p>حلو وعميق، ثابت ومريح.</p></div>
+<div class="card"><h3>المسك</h3><p>هادي ونضيف، يناسب كل يوم.</p></div>
+<div class="card"><h3>الورد الشرقي</h3><p>ناعم وغني، بلمسة كلاسيكية.</p></div>
+</div>
+</section>
+<section id="shop">
+<h2>المنتجات والأسعار</h2>
+<div class="filters"><button class="on" data-f="">الكل</button><button data-f="عود">عود</button><button data-f="عنبر">عنبر</button><button data-f="مسك">مسك</button><button data-f="ورد">ورد</button></div>
+<div class="grid">
+<div class="card" data-t="عود"><h3>دهن العود</h3><p>تركيبة غنية وثابتة للمناسبات.</p><strong>1000 ج.م</strong></div>
+<div class="card" data-t="عود"><h3>عود ملكي</h3><p>عود بلمسة دخانية فخمة.</p><strong>850 ج.م</strong></div>
+<div class="card" data-t="عنبر"><h3>عنبر الأصيل</h3><p>دافي وحلو ومناسب للشتا.</p><strong>600 ج.م</strong></div>
+<div class="card" data-t="ورد"><h3>ورد شرقي</h3><p>ورد مع لمسة عود خفيفة.</p><strong>450 ج.م</strong></div>
+<div class="card" data-t="مسك"><h3>مسك أبيض</h3><p>هادي ونضيف لكل يوم.</p><strong>300 ج.م</strong></div>
+<div class="card" data-t="مسك"><h3>معطر شعر بالمسك</h3><p>ريحة خفيفة ومنعشة.</p><strong>250 ج.م</strong></div>
+</div>
+</section>
+<section>
+<h2>تختار إزاي؟</h2>
+<div class="grid">
+<div class="card"><h3>لكل يوم</h3><p>المسك الأبيض: خفيف ومش مزعج في الشغل.</p></div>
+<div class="card"><h3>للسهرات</h3><p>العود الملكي أو دهن العود.</p></div>
+<div class="card"><h3>للهدايا</h3><p>الورد الشرقي أو العنبر.</p></div>
+</div>
+</section>
+<section id="visit">
+<h2>زورنا</h2>
+<div class="card"><p>تعالى المحل وجرّب الروايح بنفسك قبل ما تختار.</p></div>
+</section>
+<footer>الأصيل للعطور · نموذج تصميم تجريبي</footer>
+</main>
+<script>
+document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('[data-t]').forEach(c=>c.hidden=!!b.dataset.f&&c.dataset.t!==b.dataset.f);
+}));
+</script>
+</body>
+</html>
